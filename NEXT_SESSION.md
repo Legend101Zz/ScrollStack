@@ -2017,3 +2017,10 @@ known limitations are recorded under
 - OCR found no letters in accepted image layers, but several accepted images
   contain empty balloon shapes. Visible words are deterministic renderer
   output; future targeted work should suppress the empty generated shapes.
+
+## Development log
+
+### 2026-08-30
+- Document the source ledger so the narrow case stops going through the wide path.
+- Instrument the docker compose stack so the same input no longer produces two different results.
+- Audit the reel cutter so the reported count matches the count actually performed.
