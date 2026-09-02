@@ -2024,3 +2024,8 @@ known limitations are recorded under
 - Document the source ledger so the narrow case stops going through the wide path.
 - Instrument the docker compose stack so the same input no longer produces two different results.
 - Audit the reel cutter so the reported count matches the count actually performed.
+
+### 2026-09-02
+- Land the manifest so the narrow case stops going through the wide path.
+- Fix the continuity pass so the two paths can no longer disagree.
+- Guard the chapter splitter so the message is written once and read by everyone.
