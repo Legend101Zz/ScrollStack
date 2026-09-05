@@ -2029,3 +2029,6 @@ known limitations are recorded under
 - Land the manifest so the narrow case stops going through the wide path.
 - Fix the continuity pass so the two paths can no longer disagree.
 - Guard the chapter splitter so the message is written once and read by everyone.
+
+### 2026-09-05
+- Guard the continuity pass so the old behaviour stays reachable behind the same flag.
