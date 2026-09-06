@@ -2032,3 +2032,7 @@ known limitations are recorded under
 
 ### 2026-09-05
 - Guard the continuity pass so the old behaviour stays reachable behind the same flag.
+
+### 2026-09-06
+- Extend the docker compose stack so the reported count matches the count actually performed.
+- Correct the reel cutter so the retry stops at the first success.
