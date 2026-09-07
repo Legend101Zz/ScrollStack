@@ -2036,3 +2036,7 @@ known limitations are recorded under
 ### 2026-09-06
 - Extend the docker compose stack so the reported count matches the count actually performed.
 - Correct the reel cutter so the retry stops at the first success.
+
+### 2026-09-07
+- Validate the reel cutter so the narrow case stops going through the wide path.
+- Rewrite the chapter splitter so the message is written once and read by everyone.
